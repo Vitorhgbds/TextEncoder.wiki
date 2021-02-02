@@ -28,5 +28,3 @@
 4. To encode the message, present the characters of each column with a space between each column texts.
    The encoded message for our example is:
    Adsoabo monutil iltksll llcncla laoooir irowoos oslwln niYhAd
-
-The program is capable of encoding and decoding a message written in a text file.
