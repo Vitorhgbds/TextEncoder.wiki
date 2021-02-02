@@ -32,3 +32,5 @@
 
       ollars
 
+6. To write the solution is easy, only needed read the matrix in the left to right and up to down.
+   example of the decoded phrase: "AmilliondollarsisntcoolYouknowwhatscoolAbilliondollars"
