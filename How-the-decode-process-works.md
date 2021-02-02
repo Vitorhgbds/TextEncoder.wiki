@@ -8,7 +8,7 @@
 
 3. Remove all spaces and special characters in the sentence.
 
-   example phrase turn into "AdsoabomonutililtksllllcnclalaoooirirowoososlwlnniYhAd".
+   the example phrase must turn "AdsoabomonutililtksllllcnclalaoooirirowoososlwlnniYhAd".
 
 4. Maybe the last row has empty spaces, to avoid that we need calculate (rows * columns - sentence length). The result is the number of empty spaces the last row has.
 
