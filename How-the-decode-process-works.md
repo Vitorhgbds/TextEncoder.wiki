@@ -10,8 +10,19 @@
 
    the example phrase must turn "AdsoabomonutililtksllllcnclalaoooirirowoososlwlnniYhAd".
 
-4. Maybe the last row has empty spaces, to avoid that we need calculate (rows * columns - sentence length). The result is the number of empty spaces the last row has.
+4. Maybe the last row has empty spaces, to avoid that we need calculate (rows * columns - sentence length). The result is the number of empty spaces has that last row.
 
-   Example: 7 * 8 = 56 spaces in matrix, but the lenght of the sentence is 54. So is 56 - 54 = 2 last spaces need to be avoided.
+   Example: 7 * 8 = 56 spaces in matrix, but the length of the sentence is 54. So is 56 - 54 = 2 last spaces need to be avoided.
 
-5. 
+5. To remount the encoded matrix we need each column with sentence in order.
+   
+   Like this:
+
+Amillion\n
+dollarsi\n
+sntcoolY\n
+ouknowwh\n
+atscoolA\n
+billiond\n
+ollars
+
