@@ -18,19 +18,19 @@
    
    Like this:
 
-      Amillion
+      _Amillion_
 
-      dollarsi
+      _dollarsi_
 
-      sntcoolY
+      _sntcoolY_
 
-      ouknowwh
+      _ouknowwh_
 
-      atscoolA
+      _atscoolA_
 
-      billiond
+      _billiond_
 
-      ollars
+      _ollars_
 
 6. To write the solution is easy, only needed read the matrix in the left to right and up to down.
    example of the decoded phrase: "AmilliondollarsisntcoolYouknowwhatscoolAbilliondollars"
