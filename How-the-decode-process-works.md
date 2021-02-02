@@ -18,11 +18,11 @@
    
    Like this:
 
-Amillion\n
-dollarsi\n
-sntcoolY\n
-ouknowwh\n
-atscoolA\n
-billiond\n
-ollars
+`Amillion`
+`dollarsi`
+`sntcoolY`
+`ouknowwh`
+`atscoolA`
+`billiond`
+`ollars`
 
