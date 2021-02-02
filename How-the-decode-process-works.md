@@ -14,7 +14,7 @@
 
    Example: 7 * 8 = 56 spaces in matrix, but the length of the sentence is 54. So is 56 - 54 = 2 last spaces need to be avoided.
 
-5. To remount the encoded matrix we need each column with sentence in order.
+5. To remount the encoded matrix we need fill each column with sentence in order.
    
    Like this:
 
