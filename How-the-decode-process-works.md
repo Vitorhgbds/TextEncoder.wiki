@@ -10,7 +10,7 @@
 
    the example phrase must turn "AdsoabomonutililtksllllcnclalaoooirirowoososlwlnniYhAd".
 
-4. Maybe the last row has empty spaces, to avoid that we need calculate (rows * columns - sentence length). The result is the number of empty spaces has that last row.
+4. Maybe the last row Will have empty spaces, to avoid that we need calculate (rows * columns - sentence length). The result is the number of empty spaces has that last row.
 
    Example: 7 * 8 = 56 spaces in matrix, but the length of the sentence is 54. So is 56 - 54 = 2 last spaces need to be avoided.
 
