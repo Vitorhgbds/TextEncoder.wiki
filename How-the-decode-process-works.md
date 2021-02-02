@@ -1,13 +1,17 @@
 1. Count the number of words in encoded phrase, this is the number of columns needed to remount the encoded matrix.
+
    for example the phrase is "Adsoabo monutil iltksll llcncla laoooir irowoos oslwln niYhAd" and has 8 columns because is 8 words.
 
-2. Count the length of the first word in sentence, this is the number of rows needed to next step.
+2. Count the length of the first word in sentence, this is the number of rows needed in the next step.
+
    for example "Adsoabo" has 7 letters, so the matrix has 7 rows.
 
 3. Remove all spaces and special characters in the sentence.
+
    example phrase turn into "AdsoabomonutililtksllllcnclalaoooirirowoososlwlnniYhAd".
 
 4. Maybe the last row has empty spaces, to avoid that we need calculate (rows * columns - sentence length). The result is the number of empty spaces the last row has.
+
    Example: 7 * 8 = 56 spaces in matrix, but the lenght of the sentence is 54. So is 56 - 54 = 2 last spaces need to be avoided.
 
 5. 
